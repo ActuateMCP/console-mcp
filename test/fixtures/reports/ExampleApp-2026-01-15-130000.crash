@@ -1,0 +1,16 @@
+Process:               ExampleApp [4245]
+Path:                  /Users/tester/Library/Developer/CoreSimulator/Devices/22222222-2222-2222-2222-222222222222/data/Containers/Bundle/Application/ExampleApp.app/ExampleApp
+Identifier:            com.example.ExampleApp
+Version:               1.0 (12)
+Date/Time:             2026-01-15 13:00:00.000 -0500
+Launch Time:           2026-01-15 11:59:50.000 -0500
+
+Exception Type:        EXC_CRASH (SIGABRT)
+Termination Reason:    Namespace SIGNAL, Code 6 Abort trap: 6
+
+Thread 0 Crashed:: Dispatch queue: com.apple.main-thread
+0   ExampleApp                    	       0x100001234 main + 12
+1   dyld                          	       0x180001000 start + 2000
+
+Thread 1:
+0   libsystem_kernel.dylib        	       0x180002000 __workq_kernreturn + 8

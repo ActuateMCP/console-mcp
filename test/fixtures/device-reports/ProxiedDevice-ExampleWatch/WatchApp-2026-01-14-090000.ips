@@ -1,0 +1,7 @@
+{"bug_type":"109","timestamp":"2026-01-14 09:00:00.00 -0500","name":"WatchApp","incident_id":"00000000-0000-0000-0000-0000000000CC"}
+Incident Identifier: 00000000-0000-0000-0000-0000000000CC
+Process:             WatchApp [321]
+Date/Time:           2026-01-14 09:00:00.000 -0500
+
+Thread 0 Crashed:
+0   WatchApp   0x0000000100001000 main + 4

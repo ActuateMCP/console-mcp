@@ -1,0 +1,7 @@
+[connected:00000000-0000000000000000]
+Jan 15 10:00:00.100000 ExampleApp(CoreFoundation)[100] <Notice>: device hello
+Jan 15 10:00:00.200000 ExampleApp[100] <Error>: device failed to load
+  second line of the error
+Jan 15 10:00:00.300000 Example Helper (Beta)(libsystem_info.dylib)[101] <Debug>: debug noise
+Jan 15 10:00:00.400000 OtherDaemon[55] <Fault>: other fault
+Jan 15 10:00:00.500000 ExampleApp(UIKitCore)[100] <Info>: info detail

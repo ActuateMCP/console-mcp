@@ -1,0 +1,2 @@
+{"bug_type":"288","timestamp":"2026-01-15 09:00:00.00 -0500","os_version":"macOS 26.0 (25A100)","incident_id":"00000000-0000-0000-0000-0000000000BB"}
+{"reason":"example stackshot","frontmostPids":[4242],"big":12345678901234567891}

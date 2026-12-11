@@ -1,0 +1,33 @@
+{"app_name":"ExampleApp","timestamp":"2026-01-15 10:00:05.00 -0500","app_version":"1.0","build_version":"12","bug_type":"309","os_version":"macOS 26.0 (25A100)","bundleID":"com.example.ExampleApp","incident_id":"00000000-0000-0000-0000-0000000000AA","name":"ExampleApp"}
+{
+  "uptime" : 1000,
+  "procRole" : "Foreground",
+  "userID" : 501,
+  "modelCode" : "Mac00,0",
+  "captureTime" : "2026-01-15 10:00:05.5000 -0500",
+  "incident" : "00000000-0000-0000-0000-0000000000AA",
+  "pid" : 4242,
+  "cpuType" : "ARM-64",
+  "procName" : "ExampleApp",
+  "procPath" : "\/Applications\/ExampleApp.app\/Contents\/MacOS\/ExampleApp",
+  "bundleInfo" : {"CFBundleShortVersionString":"1.0","CFBundleVersion":"12","CFBundleIdentifier":"com.example.ExampleApp"},
+  "osVersion" : {"train":"macOS 26.0","build":"25A100","releaseType":"User"},
+  "parentProc" : "ExampleLauncher",
+  "parentPid" : 1,
+  "procLaunch" : "2026-01-15 09:59:57.0000 -0500",
+  "exception" : {"codes":"0x0000000000000001, 0x0000000000000000","type":"EXC_BAD_ACCESS","signal":"SIGSEGV","subtype":"KERN_INVALID_ADDRESS at 0x0000000000000000"},
+  "termination" : {"namespace":"SIGNAL","code":11,"indicator":"Segmentation fault: 11","byProc":"exc handler","byPid":4242},
+  "vmRegionInfo" : "0 is not in any region.",
+  "faultingThread" : 0,
+  "threads" : [
+    {"triggered":true,"id":1001,"queue":"com.apple.main-thread","threadState":{"x":[{"value":0},{"value":18446744073709551615},{"value":4294967296}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4294971000},"cpsr":{"value":1610616832},"fp":{"value":6000000000},"sp":{"value":6000000016},"esr":{"value":2449473606,"description":"(Data Abort) byte read Translation fault"},"pc":{"value":4294968530,"matchesCrashFrame":1},"far":{"value":0}},
+     "frames":[{"imageOffset":1234,"symbol":"-[ExampleView crash]","symbolLocation":12,"imageIndex":0,"sourceFile":"ExampleView.m","sourceLine":42},{"imageOffset":5678,"symbol":"main","symbolLocation":40,"imageIndex":0,"sourceFile":"main.m","sourceLine":10},{"imageOffset":100,"symbol":"start","symbolLocation":2000,"imageIndex":1}]},
+    {"id":1002,"name":"worker","frames":[{"imageOffset":300,"symbol":"__workq_kernreturn","symbolLocation":8,"imageIndex":2}]}
+  ],
+  "usedImages" : [
+    {"source":"P","arch":"arm64","base":4294967296,"size":16384,"uuid":"11111111-2222-3333-4444-555555555555","path":"\/Applications\/ExampleApp.app\/Contents\/MacOS\/ExampleApp","name":"ExampleApp","CFBundleIdentifier":"com.example.ExampleApp","CFBundleShortVersionString":"1.0","CFBundleVersion":"12"},
+    {"source":"P","arch":"arm64e","base":6442450944,"size":500000,"uuid":"22222222-2222-3333-4444-555555555555","path":"\/usr\/lib\/dyld","name":"dyld"},
+    {"source":"P","arch":"arm64e","base":6442950944,"size":30000,"uuid":"33333333-2222-3333-4444-555555555555","path":"\/usr\/lib\/system\/libsystem_kernel.dylib","name":"libsystem_kernel.dylib"}
+  ],
+  "vmSummary" : "ReadOnly portion of Libraries: Total=1.0M"
+}
